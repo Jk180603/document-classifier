@@ -1,0 +1,16 @@
+{
+  "test_accuracy": 0.9755102040816327,
+  "test_f1": 0.9756442669233593,
+  "best_val_f1": 0.9658258783739484,
+  "label_map": {
+    "business": 0,
+    "entertainment": 1,
+    "politics": 2,
+    "sport": 3,
+    "tech": 4
+  },
+  "num_classes": 5,
+  "max_len": 256,
+  "model_name": "distilbert-base-uncased",
+  "epochs": 5
+}

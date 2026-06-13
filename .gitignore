@@ -1,0 +1,11 @@
+cat > .gitignore << 'EOF'
+venv/
+__pycache__/
+*.pyc
+.env
+mlruns/
+models/*.pt
+models/*.bin
+data/
+*.log
+EOF
